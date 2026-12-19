@@ -27,6 +27,7 @@ def _require_env(name):
 
 
 def main():
+    from telegram import Update
     from telegram.ext import (
         Application,
         CallbackQueryHandler,
