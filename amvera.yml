@@ -1,0 +1,14 @@
+# Конфигурация деплоя на Amvera Cloud (https://docs.amvera.ru)
+meta:
+  environment: python
+  toolchain:
+    name: pip
+  version: "3.11"
+
+build:
+  requirementsPath: requirements.txt
+
+run:
+  command: python main.py
+  # Постоянное хранилище Amvera: SQLite-база переживает перезапуски и пересборки
+  persistenceMount: /data
